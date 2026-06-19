@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>a letter for Paris</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400&family=Inter:wght@300;400&display=swap" rel="stylesheet" />
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      background: #0a0a0a;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 3rem 1.5rem 4rem;
+      font-family: 'Inter', sans-serif;
+    }
+    .grain {
+      position: fixed;
+      inset: 0;
+      background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
+      pointer-events: none;
+      opacity: 0.5;
+      z-index: 0;
+    }
+    .content {
+      position: relative;
+      z-index: 1;
+      max-width: 560px;
+      width: 100%;
+    }
+    .to-label {
+      font-size: 11px;
+      letter-spacing: 0.2em;
+      color: #555;
+      text-transform: uppercase;
+      margin-bottom: 0.5rem;
+      font-weight: 300;
+    }
+    .name {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.8rem;
+      color: #f0ece4;
+      font-weight: 400;
+      margin-bottom: 0.25rem;
+      line-height: 1.1;
+    }
+    .divider {
+      width: 40px;
+      height: 1px;
+      background: #333;
+      margin: 1.5rem 0 2.5rem;
+    }
+    .letter-body {
+      color: #b0a898;
+      font-size: 15px;
+      line-height: 1.9;
+      font-weight: 300;
+    }
+    .letter-body p { margin-bottom: 1.5rem; }
+    .letter-body .highlight { color: #d4c9b8; font-style: italic; }
+    .letter-body .strong { color: #e8e0d4; font-weight: 400; }
+    .closing {
+      margin-top: 2.5rem;
+      padding-top: 2rem;
+    }
+    .closing-text {
+      font-size: 13px;
+      color: #444;
+      letter-spacing: 0.05em;
+      margin-bottom: 1rem;
+      font-weight: 300;
+    }
+    .sig {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.4rem;
+      color: #6b5f4e;
+      font-style: italic;
+    }
+    .footer-note {
+      margin-top: 3rem;
+      font-size: 11px;
+      color: #2a2a2a;
+      letter-spacing: 0.1em;
+      text-align: center;
+      font-weight: 300;
+    }
+    .ornament {
+      text-align: center;
+      color: #2a2a2a;
+      font-size: 18px;
+      margin-bottom: 2.5rem;
+      letter-spacing: 0.3em;
+    }
+  </style>
+</head>
+<body>
+  <div class="grain"></div>
+  <div class="content">
+    <div class="ornament">· · ·</div>
+    <p class="to-label">a letter for</p>
+    <h1 class="name">Paris.</h1>
+    <div class="divider"></div>
+
+    <div class="letter-body">
+      <p>
+        I'm sorry. Not because I have to be
+        but because <span class="strong">you mean enough to me
+        that hurting you is something I never want to do.</span>
+      </p>
+
+      <p>
+        I think about you more than you know.
+        In the quiet moments, in the middle of everything
+        <span class="highlight">you're always somewhere in my mind.</span>
+        That doesn't just go away.
+        That doesn't just stop because things got hard.
+      </p>
+
+      <p>
+        What we have, what we built
+        I don't take that lightly.
+        Every memory, every moment, every time
+        you made me feel like the world made sense
+        <span class="strong">I hold all of that.</span>
+      </p>
+
+      <p>
+        I'm not asking you to forget.
+        I'm not asking you to pretend nothing happened.
+        I'm just asking you to <span class="highlight">believe in us one more time.</span>
+      </p>
+
+      <p>
+        Because I still do.
+        I still believe that what we are together
+        is worth fighting for.
+        And I will choose you
+        <span class="strong">again and again and again</span>
+        if you'll let me.
+      </p>
+
+      <p>
+        Please give us another chance.
+        Not a perfect one.
+        <span class="highlight">Just a real one.</span>
+        That's all I'm asking.
+      </p>
+
+      <p>
+        I love you, Paris.
+      </p>
+    </div>
+
+    <div class="closing">
+      <p class="closing-text">always yours,</p>
+      <p class="sig">Marky</p>
+    </div>
+
+    <p class="footer-note">written with everything i have &nbsp;·&nbsp; june 2026</p>
+  </div>
+</body>
+</html>
